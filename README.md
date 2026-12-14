@@ -78,25 +78,11 @@ cero.
 
 ## Capturas de pantalla
 
-Agrega aquí al menos dos capturas reales del programa funcionando.
-Guarda las imágenes en una carpeta llamada `capturas` dentro del
-repositorio y utiliza estos nombres:
 
-### Captura 1: Registro y listado de computadoras
-
-![Registro y listado de computadoras](capturas/registro-y-listado.png)
-
-### Captura 2: Operaciones de administración
-
-![Asignación, reporte de daño o reparación](capturas/operaciones.png)
-
-> **Importante:** reemplaza las imágenes de ejemplo por capturas tomadas
-> al ejecutar tu propio programa. Las imágenes deben estar guardadas en
-> la carpeta `capturas` con los nombres indicados.
 
 ## Autor
 
-Chris Rymer
+CRymer
 
 ## Archivo principal
 
